@@ -5,7 +5,7 @@
 <path d="M14.5,0.5 H401.5 Q415.5,0.5 415.5,14.5 V195.5 Q415.5,209.5 401.5,209.5 H14.5 Q0.5,209.5 0.5,195.5 V14.5 Q0.5,0.5 14.5,0.5 Z" fill="url(#lg)" stroke="#16211C"/>
 <rect x="62" y="0.5" width="291" height="1" fill="url(#le)"/>
 <text x="26" y="42" font-size="10.5" fill="#6B8075" font-weight="500" letter-spacing="1.6">LANGUAGES · BY REPO</text>
-<text x="390" y="42" font-size="10.5" fill="#6B8075" font-weight="500" text-anchor="end" letter-spacing="1.6">32 REPOS</text>
+<text x="390" y="42" font-size="10.5" fill="#6B8075" font-weight="500" text-anchor="end" letter-spacing="1.6">35 REPOS</text>
 <line x1="26" y1="60" x2="390" y2="60" stroke="#16211C"/>
 <text x="26" y="94" font-size="12.5" fill="#E6EEE9">typescript</text>
 <rect x="150" y="85" width="196" height="8" rx="4" fill="#060A08" stroke="#16211C"/>
